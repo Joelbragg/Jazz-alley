@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Jazz Alley - Music Theory</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;background:#111519;color:#eee;font-family:Arial,sans-serif;padding:18px}
+
+header{text-align:center;padding:20px}
+
+h1{font-family:Georgia,serif;font-size:38px;letter-spacing:3px;margin:5px}
+
+.gold{color:#d5b36b}
+
+.subtitle{letter-spacing:3px;color:#aaa}
+
+.panel{background:#20272d;border:1px solid #48515a;border-radius:12px;padding:18px;margin:15px 0}
+
+h2{color:#d5b36b;margin-top:0}
+
+select,button{font-size:16px;padding:12px;border-radius:7px;border:1px solid #777;background:#303941;color:white;margin:5px}
+
+button:active{background:#a47c37}
+
+#notes{font-size:23px;letter-spacing:5px;text-align:center;padding:15px}
+
+#formula{text-align:center;color:#d5b36b}
+
+.keyboard{display:flex;justify-content:center;gap:3px;margin:20px 0;flex-wrap:wrap}
+
+.key{width:36px;height:105px;background:#fff;color:#111;border-radius:0 0 5px 5px;display:flex;align-items:end;justify-content:center;padding-bottom:8px;font-size:12px;border:1px solid #888}
+
+.key.black{background:#151515;color:white;height:70px;width:30px;border:1px solid #777}
+
+.key.active{background:#d5b36b;color:#111}
+
+.staff{width:100%;height:auto;background:#f8f5ec;border-radius:7px;margin:8px 0}
+
+.staff line{stroke:#222;stroke-width:1.5}
+
+.staff text{fill:#222;font-family:serif}
+
+.explain{line-height:1.6;color:#ddd}
+
+footer{text-align:center;color:#888;padding:
